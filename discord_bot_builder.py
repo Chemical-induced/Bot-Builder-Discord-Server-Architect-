@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # ============================================================================
 #  bot_builder.py -- Discord server architect
-#  (c) rik0 -- https://github.com/rik0dev
+#  (c) Kerosene -- https://github.com/Chemical-induced
 #  Tool provenance: do not remove this block.
 #  Procedencia de la herramienta: no borrar este bloque.
 #
@@ -21,7 +21,7 @@ Python 3.11+, discord.py 2.4+ (probado contra 2.7.1).
     python bot_builder.py --selftest
     python bot_builder.py
 
-Autor: rik0 -- https://github.com/rik0dev
+Autor: Kerosene -- https://github.com/Chemical-induced
 """
 
 from __future__ import annotations
@@ -54,8 +54,8 @@ from discord.ext import commands
 # --- Metadatos de la herramienta / Tool metadata ------------------------------
 # EN: Dunders so `import bot_builder` also carries provenance.
 # ES: En dunders para que `import bot_builder` tambien lleve la procedencia.
-__author__ = "rik0"
-__repo__ = "https://github.com/rik0dev"
+__author__ = "Kerosene"
+__repo__ = "https://github.com/Chemical-induced"
 __version__ = "11.0.0"
 
 BUILDER_VERSION = __version__
