@@ -119,8 +119,8 @@ discord.py
 
 Instalación
 
-git clone URL_DE_TU_REPOSITORIO
-cd NOMBRE_DE_TU_PROYECTO
+git clone URL del repo que quieres clonar y usar
+cd nombre de la carpeta o directamente nombre del proyecto si no lo tienes en una carpeta claro, nombre del archivo y listo
 pip install -r requirements.txt
 
 Configura el token de tu bot y ejecuta:
